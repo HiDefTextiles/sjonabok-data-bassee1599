@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "dataset": "sjonabok-data-bassee1599",
+  "source_url": "https://archive.org/details/beatus-1549-new-vnd-vollkomich-wlb",
+  "object": {
+    "title": "New vnd vollkömmlich Modelbuch: Von allerhandt schöner art zu Nehen, Wircken, vnd Sticken",
+    "publisher": "Romanus Beatus (printer), for Nicolaus Bassée",
+    "place": "Frankfurt am Main",
+    "year": "1599",
+    "holder": "Württembergische Landesbibliothek"
+  },
+  "overview": {
+    "catalogue_note": "50 plate pages printed on one side (n9 to n98); scans only about 1100 px wide, so cells are 5 to 10 px. n48 is a counted alphabet (Stafróf). n80 to n88 are lace-like and mostly marked redo."
+  },
+  "dataset_catalogue": {
+    "code": "bassee1599",
+    "title": "New vnd vollkömmlich Modelbuch: Von allerhandt schöner art zu Nehen, Wircken, vnd Sticken",
+    "author": "",
+    "publisher": "Romanus Beatus (printer), for Nicolaus Bassée",
+    "place": "Frankfurt am Main",
+    "country": "Germany",
+    "year": "1599",
+    "year_note": "archive.org id says 1549; the imprint reads M.D.XCIX",
+    "kind": "printed pattern book (woodcut)",
+    "holder": "Württembergische Landesbibliothek",
+    "holder_place": "Stuttgart",
+    "accession": "",
+    "record_url": "https://archive.org/details/beatus-1549-new-vnd-vollkomich-wlb",
+    "rights": "Public domain work (1599); WLB digitisation",
+    "rights_source": "WLB scans on archive.org; the sister WLB item (König 1599) is marked CC0; only extracted grids are published",
+    "images": "107",
+    "chart_plates": "50",
+    "notes": "50 plate pages printed on one side (n9 to n98); scans only about 1100 px wide, so cells are 5 to 10 px. n48 is a counted alphabet (Stafróf). n80 to n88 are lace-like and mostly marked redo.",
+    "lat": "50.1109",
+    "lon": "8.6821",
+    "status": "partly digitised (43 charts)",
+    "first_edition": "1599",
+    "copied_from": "",
+    "copied_note": ""
+  },
+  "linked_records": [
+    {
+      "url": "https://archive.org/details/beatus-1549-new-vnd-vollkomich-wlb",
+      "role": "Source record for this copy"
+    },
+    {
+      "url": "https://archive.org/metadata/beatus-1549-new-vnd-vollkomich-wlb",
+      "role": "Archive item metadata"
+    }
+  ],
+  "provenance": [],
+  "exhibition_history": [],
+  "catalogue_raisonne": [],
+  "references": [],
+  "section_status": {
+    "provenance": "not_available_in_consulted_records",
+    "exhibition_history": "not_available_in_consulted_records",
+    "catalogue_raisonne": "not_available_in_consulted_records",
+    "references": "not_available_in_consulted_records"
+  }
+}
