@@ -2,7 +2,7 @@
 
 This draft contains 43 existing Sjónabók grids. The chart ledger contains 18 entries still marked `redo`.
 
-- [Browse and download TXT grids](https://sjonabok.github.io/sjonabok-data-bassee1599/)
+- [Browse and download TXT grids](https://sjonabok.github.io/data-bassee1599/)
 - [Source catalogue and rights](metadata/README.md)
 - [Source record](https://archive.org/details/beatus-1549-new-vnd-vollkomich-wlb)
 
