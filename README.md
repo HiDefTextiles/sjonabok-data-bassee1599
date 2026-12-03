@@ -6,7 +6,7 @@ This draft contains 43 existing Sjónabók grids. The chart ledger contains 18 e
 - [Source catalogue and rights](metadata/README.md)
 - [Source record](https://archive.org/details/beatus-1549-new-vnd-vollkomich-wlb)
 
-The [source page ledger](books/images.csv) records how to find each scanned page. The [chart ledger](books/charts.csv) records the reader's region, dimensions and review result. Existing grids and reading records were copied from [Sjónabók b4368ee4e7b0](https://github.com/sjonabok/Sjonabok/tree/b4368ee4e7b0c33dd8102c4bd26c2a6f9b82f720).
+The [source page ledger](books/images.csv) records how to find each scanned page. The [chart ledger](books/charts.csv) records the reader's region, dimensions and review result. Existing grids and reading records were copied from [Sjónabók b4368ee4e7b0](https://github.com/sjonabok/digitiser/tree/b4368ee4e7b0c33dd8102c4bd26c2a6f9b82f720).
 
 50 plate pages printed on one side (n9 to n98); scans only about 1100 px wide, so cells are 5 to 10 px. n48 is a counted alphabet (Stafróf). n80 to n88 are lace-like and mostly marked redo.
 
